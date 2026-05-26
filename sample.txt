@@ -1,0 +1,25 @@
+Mã câu hỏi
+tf9udmqa
+Sao chép
+Exam Server
+36.50.135.242
+Sao chép
+Dùng host này thay cho địa chỉ Exam Server trong đề bài
+
+Proto
+judge.proto
+Tải xuống
+Nội dung
+Một dịch vụ gRPC JudgeService được triển khai trên server tại <Exam_IP>:2240 để xử lý các bài toán với đối tượng qua Protocol Buffers.
+
+Yêu cầu: Viết chương trình tại máy trạm (gRPC client, plaintext, không TLS) để giao tiếp với JudgeService và thực hiện các công việc sau.
+
+a. Tạo gRPC client plaintext tới cổng 2240 và gọi JudgeService.Request với mã sinh viên và alias runtime được giao.
+
+b. Server trả về request_id và data là chuỗi JSON sản phẩm gồm name, price, taxRate, discount.
+
+c. Tính finalPrice = price * (1 + taxRate / 100) - discount. Trong bài này discount là số tiền giảm trực tiếp, không phải phần trăm.
+
+d. Gọi JudgeService.Submit với answer là finalPrice dạng chuỗi, làm tròn 2 chữ số thập phân.
+
+e. Sai số chấp nhận tối đa 0.01.
